@@ -1,0 +1,136 @@
+{
+    "n8n": [
+        {
+            "title": "I built a WhatsApp + voice AI agent in n8n that handles 90% of customer service. Sold the business, the buyer kept it running without me",
+            "url": "https://www.reddit.com/r/n8n/comments/1sc3i30/i_built_a_whatsapp_voice_ai_agent_in_n8n_that/",
+            "post_url": "https://www.reddit.com/r/n8n/comments/1sc3i30/i_built_a_whatsapp_voice_ai_agent_in_n8n_that/",
+            "score": 295,
+            "comments": 46,
+            "engagement": 341,
+            "created_utc": 1775290051.0,
+            "author": "Beach-Independent",
+            "author_image": "https://styles.redditmedia.com/t5_376brg/styles/profileIcon_0xrqms4zlxog1.png",
+            "description": "I owned a device repair shop for 16 years. I was losing 80+ hours a month answering the same WhatsApp messages: \"how much to fix my screen?\", \"when can I pick it up?\", \"do you have...",
+            "image": "https://preview.redd.it/m1bxfpxxs4tg1.jpg?width=2512&format=pjpg&auto=webp&s=d5328c59e7a695a2763b29235216a064a28fcc8a"
+        },
+        {
+            "title": "This is what I'm trying to create.",
+            "url": "https://i.redd.it/ngszlx7wottg1.png",
+            "post_url": "https://www.reddit.com/r/n8n/comments/1sf6ozc/this_is_what_im_trying_to_create/",
+            "score": 138,
+            "comments": 24,
+            "engagement": 162,
+            "created_utc": 1775591416.0,
+            "author": "oregh",
+            "author_image": "https://i.redd.it/snoovatar/avatars/d607bc0d-9385-4bf1-9202-3f79efd25685-headshot.png",
+            "description": "Conteúdo multimídia direto, confira o link no post com a comunidade.",
+            "image": "https://preview.redd.it/ngszlx7wottg1.png?auto=webp&s=90c10a1fa468b496b59a42b93b6c28f49e176b35"
+        },
+        {
+            "title": "I set up n8n-based AI assistants for 10+ non-technical people in last 2 month , here's what I learned",
+            "url": "https://www.reddit.com/r/n8n/comments/1se1dv8/i_set_up_n8nbased_ai_assistants_for_10/",
+            "post_url": "https://www.reddit.com/r/n8n/comments/1se1dv8/i_set_up_n8nbased_ai_assistants_for_10/",
+            "score": 84,
+            "comments": 27,
+            "engagement": 111,
+            "created_utc": 1775487771.0,
+            "author": "Upper_Bass_2590",
+            "author_image": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+            "description": "Been using n8n for a while now and started helping friends and people in my network set it up as personal AI assistants. Most of them are non-technical lawyers, finance people, age...",
+            "image": null
+        },
+        {
+            "title": "I automated my entire X content strategy with n8n. here's everything, open sourced",
+            "url": "https://www.reddit.com/r/n8n/comments/1sc90y5/i_automated_my_entire_x_content_strategy_with_n8n/",
+            "post_url": "https://www.reddit.com/r/n8n/comments/1sc90y5/i_automated_my_entire_x_content_strategy_with_n8n/",
+            "score": 70,
+            "comments": 26,
+            "engagement": 96,
+            "created_utc": 1775308649.0,
+            "author": "Professional_Ebb1870",
+            "author_image": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfZWI5NTlhNzE1ZGZmZmU2ZjgyZjQ2MDU1MzM5ODJjNDg1OWNiMTRmZV8xOTU3MzUyOQ_rare_679e7787-5c39-4fc2-974c-96a260b833b9-headshot.png",
+            "description": "I automated my entire X content strategy with n8n. here's everything, open sourced\n\nbeen running this for a few months now and figured I'd just put it all out there\n\nthree workflow...",
+            "image": "https://preview.redd.it/9ts7ffibd6tg1.png?width=1375&format=png&auto=webp&s=e3b9ed9c16fb375ca4cfb170f957c1bd9cdb18af"
+        },
+        {
+            "title": "I spent 2 months building a WhatsApp AI sales agent for my family's clothing store. 44 nodes, 2 AI agents, 8 conversation stages. Here's what I actually built.",
+            "url": "https://i.redd.it/80ircgbv78rg1.jpeg",
+            "post_url": "https://www.reddit.com/r/n8n/comments/1s3hejk/i_spent_2_months_building_a_whatsapp_ai_sales/",
+            "score": 328,
+            "comments": 105,
+            "engagement": 433,
+            "created_utc": 1774459946.0,
+            "author": "atul_k09",
+            "author_image": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png",
+            "description": "My family runs a clothing store in Jaipur. Like most small retail shops in India, their entire customer interaction happens on WhatsApp.\n\nEvery day, my brother was handling the sam...",
+            "image": "https://preview.redd.it/80ircgbv78rg1.jpeg?auto=webp&s=b977962f430b8be8e62647be53dcf750b935906e"
+        }
+    ],
+    "automation": [
+        {
+            "title": "What do you think",
+            "url": "https://i.redd.it/fbknqxqpz6tg1.jpeg",
+            "post_url": "https://www.reddit.com/r/automation/comments/1scc6tj/what_do_you_think/",
+            "score": 870,
+            "comments": 71,
+            "engagement": 941,
+            "created_utc": 1775316605.0,
+            "author": "FrostyBother3984",
+            "author_image": "https://i.redd.it/snoovatar/avatars/3bffbaf3-b5ef-4535-b684-4c32c8fdeeb8-headshot.png",
+            "description": "Conteúdo multimídia direto, confira o link no post com a comunidade.",
+            "image": "https://preview.redd.it/fbknqxqpz6tg1.jpeg?auto=webp&s=470b2dc4015c92d2a006b180d91fab21900a50ac"
+        },
+        {
+            "title": "I got tired of doing Microsoft Rewards manually, so I spent months building a desktop app to automate it like a human",
+            "url": "https://www.reddit.com/gallery/1sdc0u2",
+            "post_url": "https://www.reddit.com/r/automation/comments/1sdc0u2/i_got_tired_of_doing_microsoft_rewards_manually/",
+            "score": 56,
+            "comments": 42,
+            "engagement": 98,
+            "created_utc": 1775415838.0,
+            "author": "18safarov",
+            "author_image": "https://styles.redditmedia.com/t5_7wj6cs/styles/profileIcon_snooab32bd62-5a2c-4e14-aaef-9e6bb8b82cfa-headshot.png",
+            "description": "Hey everyone!  \nI'm a 2nd-year CS student, and I build a fully packaged desktop app to automate Microsoft Rewards points. I wanted to make something that actually avoids detection ...",
+            "image": null
+        },
+        {
+            "title": "I built this because I was tired wondering what the f my agents were doing and why.",
+            "url": "https://www.reddit.com/gallery/1seqrjc",
+            "post_url": "https://www.reddit.com/r/automation/comments/1seqrjc/i_built_this_because_i_was_tired_wondering_what/",
+            "score": 38,
+            "comments": 47,
+            "engagement": 85,
+            "created_utc": 1775552969.0,
+            "author": "Powerful-One4265",
+            "author_image": "https://www.redditstatic.com/avatars/defaults/v2/avatar_default_3.png",
+            "description": "Hey Folks,\n\nHope everything is going well, thought I would share this here as its a project I have been working on for 8 months, and would be cool to see peoples opinions, so far p...",
+            "image": null
+        },
+        {
+            "title": "Agentic AI roles up 986% last year. 52,000 tech jobs gone in the same period. If that doesn't make you rethink your Career trajectory I don't know what will",
+            "url": "https://www.reddit.com/r/automation/comments/1sfogw0/agentic_ai_roles_up_986_last_year_52000_tech_jobs/",
+            "post_url": "https://www.reddit.com/r/automation/comments/1sfogw0/agentic_ai_roles_up_986_last_year_52000_tech_jobs/",
+            "score": 55,
+            "comments": 23,
+            "engagement": 78,
+            "created_utc": 1775642411.0,
+            "author": "PRABHAT_CHOUBEY",
+            "author_image": "https://i.redd.it/snoovatar/avatars/nftv2_bmZ0X2VpcDE1NToxMzdfZWI5NTlhNzE1ZGZmZmU2ZjgyZjQ2MDU1MzM5ODJjNDg1OWNiMTRmZV8zMDI0ODAxOQ_rare_daa279cf-94a3-42f4-8948-723b75395dfb-headshot.png",
+            "description": "So a link din Post with these numbers and went down a rabbit hole. Gartner says 40% of enterprise apps will embed  task specific AI agents by 2026. Deloitte published a piece on ho...",
+            "image": null
+        },
+        {
+            "title": "I'm manually doing the tasks AI can't handle to figure out what should be automated",
+            "url": "https://www.reddit.com/r/automation/comments/1sb453b/im_manually_doing_the_tasks_ai_cant_handle_to/",
+            "post_url": "https://www.reddit.com/r/automation/comments/1sb453b/im_manually_doing_the_tasks_ai_cant_handle_to/",
+            "score": 25,
+            "comments": 53,
+            "engagement": 78,
+            "created_utc": 1775191908.0,
+            "author": "Majestic_Opinion9453",
+            "author_image": "https://i.redd.it/snoovatar/avatars/6eef032c-5d5b-42e3-b434-74bcb15dd9a2-headshot.png",
+            "description": "I kept hitting the same wall: AI tools are great at some things but completely fail at others. Instead of guessing which tasks to automate, I'm letting people tell me.\n\nYou describ...",
+            "image": null
+        }
+    ]
+}

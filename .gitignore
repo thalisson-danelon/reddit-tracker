@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Credentials
+credentials.json
+token.json
+
+# Temporary files
+.tmp/
+
+# Logs
+*.log
